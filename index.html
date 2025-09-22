@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,41 +7,44 @@
     <title>Portfolio</title>
 </head>
 <body>
-        <div class="container">
-                <div class="texto">
-                        <h1>Desenvolvedor <strong>Júnior</strong></h1>
-                        <p>Olá, sou Thalysson O. Martins, um profissional em formação em Sistemas de Informação, <br>
-                                com experiência em <strong>HTML, CSS, JS</strong> e Figma. Tenho conhecimento em gestão de projetos e <br>
-                                estou me desenvolvendo para me tornar um desenvolvedor full stack.</p>
-                        <a href="https://www.linkedin.com/in/thalysson-de-oliveira-martins/" target="_blank">LinkedIn</a>
-                        <a href="https://github.com/4909thalysson" target="_blank">GitHub</a>
-                </div>
-                <div class="imagem-perfil">
-                        <img src="imagem.png" alt="minha foto de perfil">
-                </div>
+    <div class="container">
+        <div class="texto">
+            <h1>Desenvolvedor <strong>Júnior</strong></h1>
+            <p>Olá, sou Thalysson O Martins, um profissional em formação em Sistemas de Informação, com experiência em <strong>HTML, CSS, JS</strong> e Figma. 
+                Tenho conhecimento em gestão de projetos e estou me desenvolvendo para me tornar um desenvolvedor full stack.</p>
+            <div class="links">       
+                <a href="https://www.linkedin.com/in/thalysson-de-oliveira-martins/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/4909thalysson" target="_blank">GitHub</a>
+            </div> 
         </div>
+        <div class="imagem-perfil">
+            <img src="assets/FotoPerfil.png" alt="minha foto de perfil">
+        </div>
+    </div>
 
-        <!-- Seção Projetos -->
-        <div class="projetos-bg">
-            <div>
-                <h2 style="margin-left: 16px;"><span style="color: black;">Meus</span> <span style="color: #fff;">Projetos</span></h2>
-                <div class="projetos">
-                    <div class="card-projeto">
-                        <h3>Portfólio web</h3>
-                        <p class="descricao-projeto">Criei este portfólio para compartilhar um pouco sobre mim e concentrar os projetos que estou desenvolvendo <br>
-                        Ele foi desenvolvido utilizando HTML, CSS, Figma e está hospedado no GitHub.</p>
-                    </div>
-                    <div class="card-projeto">
-                        <h3>Sistema de Ponto</h3>
-                        <div class="icones-tech">
-                        </div>
-                        <p>Sistema para registro de horas de trabalho.<br> <br>
-                        Desenvolvido com HTML, CSS e JavaScript. E está sendo implementado,
-                        uma integração com o banco de dados Firebase Google.</p>
-                        <a href="https://github.com/4909thalysson/SistemaPonto" target="_blank" class="Link Sistema de Ponto">GitHub</a>
-                    </div>
+    <section class="projetos">
+        <h2>Meus <strong>Projetos</strong></h2>
+        
+        <div class="projetos-container">
+            <div class="card_projeto__ponto">
+                <h3>Sistema de Ponto</h3>
+                <div class="icones-tech">
                 </div>
+                <img class="img__sistemaPonto" src="assets/Projeto de Ponto.png" alt="Sistema de Ponto">
+                <p>Sistema para registro de horas de trabalho.<br> <br>
+                Desenvolvido com HTML, CSS e JavaScript. E está sendo implementado,
+                uma integração com o banco de dados Firebase Google.</p>
+                <a href="https://github.com/4909thalysson/SistemaPonto" target="_blank" class="Link Sistema de Ponto">GitHub</a>
+            </div>
+            
+            <div class="card_projeto__challenge-amigo-secreto">
+                <h3>Challenge Amigo Secreto</h3>
+                <img class="img__challengeAmigoSecreto" src="assets/ff043987-239b-4661-bdb1-7f4ca6092c48.png" alt="Challenge Amigo Secreto">
+                <p>Projeto desenvolvido durante a fase de seleção do programa Oracle Next Education. <br> <br>
+                O objetivo do projeto é sortear os amigos secretos de forma automática, utilizando HTML, CSS e JavaScript.</p>
+                <a href="https://github.com/4909thalysson/secret-friend-challenge" target="_blank" class="Link Challenge Amigo Secreto">GitHub</a>
             </div>
         </div>
+    </section>
 </body>
 </html>
