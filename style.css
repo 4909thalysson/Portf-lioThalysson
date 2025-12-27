@@ -10,6 +10,35 @@ body strong {
     color: #14AE5C;
 }
 
+header {
+    background-color: #f4f4f4;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    margin: 0;
+    padding: 0;
+}
+.nav-links li {
+    margin-left: 20px;
+}
+.nav-links a {
+    color: #0e8c46;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+
+
 .container{
     width: 80%;
     display: flex;
@@ -143,7 +172,7 @@ body strong {
 .card__projeto__portfolio img, 
 .card_projeto__ponto img, 
 .card_projeto__challenge-amigo-secreto img{
-    width: 70%;
+    width: 40%;
     height: auto;
     border-radius: 5px;
     margin-bottom: 10px;
@@ -175,6 +204,57 @@ body strong {
     border-radius: 5px;
     margin-bottom: 10px;
 }
+
+.contato{
+    background-color: #ffffff;
+    color: #000000;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+form{
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+input[type="text"], 
+input[type="email"],    
+textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: #14AE5C;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover{
+    background-color: #0e8c46;
+}
+
+.footer{
+    background-color: #0e8c46;
+    color: #f4f4f4;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Estilos responsivos para dispositivos móveis */
 
 @media (max-width: 768px){
     .container{

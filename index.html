@@ -6,6 +6,14 @@
     <link rel="stylesheet" href="style.css">
     <title>Portfolio</title>
 </head>
+<header>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="about.html">Sobre mim</a></li>
+            <li><a href="devlab.html">DevLab</a></li>
+        </ul>
+    </nav>
+</header>
 <body>
     <div class="container">
         <div class="texto">
@@ -46,5 +54,42 @@
             </div>
         </div>
     </section>
+
+    <section class="contato">
+        <h2>Contato</h2>
+        <p>Estou aberto a novas oportunidades e projetos. Sinta-se à vontade para entrar em contato comigo através do meu email:
+        <form
+        action="https://formspree.io/f/xykywjoq"
+        method="POST"
+        >
+        <label>
+            Seu email:
+            <input type="email" name="email">
+        </label>
+
+        <label>
+            Assunto:
+            <input type="text" name="subject">
+        </label>
+
+        <label>
+            Nome:
+            <input type="text" name="name">
+        </label>
+
+        <label>
+            Sua mensagem:
+            <textarea name="message"></textarea>
+
+        </label>
+
+        <button type="submit">Enviar</button>
+        </form>
+    </section>
 </body>
+
+    <footer class="footer">
+        <p>© 2026 Thalysson O Martins. Todos os direitos reservados.</p>
+    </footer>
+
 </html>
